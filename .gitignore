@@ -1,6 +1,7 @@
 config/credentials.json
 token.json
 emails.db
+emails.db.bak
 __pycache__/
 *.pyc
 .env
