@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Mark LinkedIn as read",
+    "predicate": "Any",
+    "conditions": [
+      { "field": "sender", "predicate": "contains", "value": "linkedin.com" },
+      { "field": "subject", "predicate": "contains", "value": "LinkedIn" }
+    ],
+    "actions": [
+      { "type": "mark_as_read" }
+    ]
+  }
+]
