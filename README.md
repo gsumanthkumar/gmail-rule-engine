@@ -83,7 +83,7 @@ gmail-rule-engine/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/gsumanthkumar/gmail-rule-engine.git
 cd gmail-rule-engine
 ```
 
